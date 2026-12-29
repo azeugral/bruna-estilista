@@ -146,3 +146,4 @@ figcaption{text-align:center;font-weight:600;margin-top:10px}
 @media(max-width:760px){.g4{grid-template-columns:1fr 1fr}.m-topo .nome{grid-template-columns:repeat(3,1fr);max-width:420px}.g2 .q{aspect-ratio:1.25}.tagp{font-size:.78rem}}
 @media(max-width:760px) and (max-height:560px) and (orientation:landscape){.colcha{grid-template-areas:"n n n n n n" "b1 c c c c b4"}.b2,.b3{display:none}}
 .tagp{color:var(--cru);width:62%;padding:16% 8% 10%;margin-top:18%;white-space:nowrap}@media(max-width:760px){.q:has(.tagp){padding:5%}.tagp{width:70%;font-size:.8rem;padding:12% 7% 8%}.tagp svg{width:50%}}
+@media(max-width:760px){.tagp{width:62%;font-size:.72rem;margin-top:12%}}
