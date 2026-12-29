@@ -3,70 +3,78 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Cerzir · Moda sustentável</title>
-<meta name="description" content="Vestidos de festa, conjuntos, jeans, acessórios e peças de casa feitos com o que já existe.">
+<title>Bruna Estilista · Moda sustentável</title>
+<meta name="description" content="Vestidos de festa, alfaiataria, jeans e peças sob medida da Bruna Estilista.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#c7de2c">
-<meta property="og:title" content="Cerzir · Moda sustentável">
+<meta name="theme-color" content="#f7a8c8">
+<meta property="og:title" content="Bruna Estilista">
 <meta property="og:description" content="Moda sustentável para pessoas que se importam.">
-<meta property="og:image" content="https://azeugral.github.io/cerzir-modelo/img/og.jpg">
+<meta property="og:image" content="https://azeugral.github.io/bruna-estilista/img/og.jpg">
 <link rel="icon" href="img/simbolo.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/titulo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="img/look0-p.webp" as="image">
-<link rel="stylesheet" href="css/site.css?v=2">
+<link rel="stylesheet" href="css/site.css?v=4">
 </head>
 <body>
 <header class="topo" id="topo">
+  <nav class="esq" aria-label="Loja"><a href="#colecao">Coleção</a><a href="#passarela">Passarela</a><a href="#atelie">Ateliê</a></nav>
   <button class="abre-menu" type="button" data-abre="menu">Menu</button>
-  <a class="marca" href="#inicio" aria-label="Cerzir, início"><img src="img/logo-vinho.svg" alt="" width="674" height="300"></a>
-  <nav aria-label="Principal"><a href="#pecas">Peças</a><a href="#passarela">Passarela</a><a href="#encomenda">Mande fazer</a><a href="#sobre">Sobre</a><a href="#medidas">Medidas</a></nav>
-  <button class="abre-sacola" type="button" data-abre="sacola">Sacola <b class="qt">0</b></button>
+  <a class="marca" href="#inicio" aria-label="Bruna Estilista, voltar ao início"><img src="img/logo-vermelho.svg" alt="" width="736" height="156"></a>
+  <div class="dir"><a href="#encomenda">Sob medida</a><a href="#medidas">Medidas</a><button type="button" data-abre="sacola">Sacola <span class="qt">0</span></button></div>
 </header>
 <main>
-<section class="hero cetim" id="inicio">
-  <h1 class="sr">Cerzir, moda sustentável</h1>
-  <div class="lado e" data-t="CER" aria-hidden="true"></div>
-  <div class="look" id="look" role="img" aria-label="Looks da coleção, com a parte de cima e a de baixo se revezando"><div class="meio baixo"><img src="img/look0-p.webp" srcset="img/look0-p.webp 560w, img/look0.webp 840w" sizes="(max-width:1000px) 80vw, 32vw" alt=""></div><div class="meio cima"><img src="img/look0-p.webp" srcset="img/look0-p.webp 560w, img/look0.webp 840w" sizes="(max-width:1000px) 80vw, 32vw" alt=""></div></div>
-  <div class="lado d" data-t="ZIR" aria-hidden="true"></div>
-  <a class="bt" href="#pecas">Ver as peças</a>
-  <p class="mote">Moda sustentável para pessoas que se importam</p>
-  <a class="bt" href="#encomenda">Mandar fazer</a>
-  <svg class="pontos" id="pontos" aria-hidden="true"></svg>
+<section class="hero" id="inicio">
+  <h1 class="sr">Bruna Estilista, moda sustentável</h1>
+  <canvas id="palco" aria-hidden="true"></canvas>
+  <div class="acoes">
+    <div class="col"><p class="frase">Estilista de moda sustentável, para pessoas que se importam</p><a class="bt" href="#colecao">Ver a coleção</a></div>
+    <div class="col"><a class="look-info" id="look-info" href="#peca-limao"><b>Vestido Limão</b><span></span></a><a class="bt preto" href="#encomenda">Fazer sob medida</a></div>
+  </div>
 </section>
-<section class="sec" id="pecas">
-  <div class="cab"><h2>Peças prontas</h2><p>Festa, alfaiataria, jeans, fuxico e casa. Tudo começa em tecido que já existia.</p></div>
+<section class="linhas" aria-label="Linhas da coleção">
+  <a href="#colecao" data-linha="festa" class="l1"><img src="img/p-festa.webp" alt="Vestido azul com corpete de renda e cauda lateral" width="492" height="1200"><b>Festa</b></a>
+  <a href="#colecao" data-linha="conjuntos" class="l2"><img src="img/p-alfaiataria.webp" alt="Blazer vermelho com gola preta e saia longa" width="343" height="1200"><b>Alfaiataria</b></a>
+  <a href="#colecao" data-linha="jeans" class="l3"><img src="img/p-jeans.webp" alt="Calça jeans ampla com corações vazados" width="478" height="1200"><b>Jeans</b></a>
+  <a href="#colecao" data-linha="casa" class="l4"><img src="img/p-casa.webp" alt="Poltrona de retalhos coloridos" width="935" height="1200"><b>Casa</b></a>
+</section>
+<section class="sec" id="colecao">
+  <div class="cab"><h2>Coleção</h2><p>Peças prontas, feitas com tecido que já existia.</p></div>
   <div class="filtros" role="group" aria-label="Filtrar peças"></div>
   <ul class="grade" id="grade"></ul>
   <button class="bt mais" type="button" id="mais">Ver todas as peças</button>
 </section>
-<div class="costura"></div>
-<section class="sec cetim vi" id="passarela">
-  <div class="cab"><h2>Na passarela</h2><p>O tecido em movimento, da organza ao veludo.</p></div>
+<section class="sec seda" id="passarela">
+  <div class="cab"><h2>Passarela</h2><p>Quatro looks em movimento, da organza ao veludo.</p></div>
   <div class="videos"><figure><video src="img/v0.mp4" poster="img/v0.jpg" muted loop playsinline preload="none" width="540" height="810" aria-label="Vestido verde-água de saia ampla"></video></figure><figure><video src="img/v1.mp4" poster="img/v1.jpg" muted loop playsinline preload="none" width="540" height="810" aria-label="Casaco vermelho com calça da mesma cor"></video></figure><figure><video src="img/v2.mp4" poster="img/v2.jpg" muted loop playsinline preload="none" width="540" height="810" aria-label="Corpete preto com saia bordada de flores"></video></figure><figure><video src="img/v3.mp4" poster="img/v3.jpg" muted loop playsinline preload="none" width="540" height="810" aria-label="Vestido rosa de mangas em camadas"></video></figure></div>
 </section>
-<div class="costura"></div>
-<section class="sec lil" id="encomenda">
-  <div class="cab"><h2>Mande fazer</h2><p>Traga a roupa, o tecido ou só a ideia. O orçamento chega pelo WhatsApp.</p></div>
+<section class="sec" id="atelie">
+  <div class="sobre">
+    <figure class="mold"><img src="img/retrato.webp" srcset="img/retrato-p.webp 800w, img/retrato.webp 1440w" sizes="(max-width:1000px) 92vw, 50vw" alt="Modelo com vestido azul-marinho drapeado, abrindo a saia diante de um portão de ferro" width="1440" height="1101"></figure>
+    <div class="txt"><h2>Moda para pessoas que se importam</h2><p>A Bruna desenha a partir do pano que já existe: vestido parado no armário, sobra de corte, cortina, lençol, jeans de três lavagens. É o tecido que decide o&nbsp;desenho.</p><a class="bt" href="#encomenda">Fazer sob medida</a></div>
+  </div>
+  <h3 class="sub">Trabalho de mão</h3>
+  <ul class="maos">
+    <li><span class="mold"><img src="img/d-flor.webp" alt="Flores de jeans aplicadas em jaqueta" width="800" height="1000"></span><b>Flor de jeans</b><p>Cortada pétala por pétala em três tons.</p></li>
+    <li><span class="mold"><img src="img/d-fuxico.webp" alt="Rodinhas de fuxico coloridas" width="800" height="1000"></span><b>Fuxico</b><p>Retalho franzido e unido um a um.</p></li>
+    <li><span class="mold"><img src="img/d-trama.webp" alt="Quadrados de jeans tramados" width="800" height="1000"></span><b>Trama</b><p>Quadrados de jeans presos com linha.</p></li>
+    <li><span class="mold"><img src="img/d-botao.webp" alt="Crochê cru e botões antigos" width="800" height="1000"></span><b>Crochê e botão</b><p>Emenda de crochê e botões guardados.</p></li>
+  </ul>
+</section>
+<section class="sec rosa" id="encomenda">
+  <div class="cab"><h2>Sob medida</h2><p>Conte o que você quer vestir. A&nbsp;etiqueta já sai com o seu nome.</p></div>
   <form class="oficina" id="form" novalidate>
-    <fieldset><legend>O que você quer?</legend><div class="amostras"></div></fieldset>
+    <div class="arara" aria-hidden="true"><div class="etiqueta"><img src="img/logo-vermelho.svg" alt="" width="736" height="156"><span class="et-est">Estilista</span><p class="et-para">Feito para <b id="et-nome">você</b></p><dl><div><dt>Peça</dt><dd id="et-peca"></dd></div><div><dt>Tamanho</dt><dd id="et-tam"></dd></div><div><dt>Serviço</dt><dd id="et-tipo"></dd></div></dl></div></div>
     <div class="ficha">
+      <fieldset><legend>O que você quer?</legend><div class="chips dois" data-n="tipo" data-o="Criar do zero|Reformar uma peça|Usar meus tecidos|Mudar um jeans"></div></fieldset>
       <fieldset><legend>Qual é a peça?</legend><div class="chips" data-n="peca" data-o="Vestido|Conjunto|Jeans|Bolsa|Casa|Outra"></div></fieldset>
       <fieldset><legend>Para quando?</legend><div class="chips" data-n="prazo" data-o="Sem pressa|Em 30 dias|Tenho evento"></div></fieldset>
-      <div class="duas"><label>Seu nome<input name="nome" autocomplete="given-name" maxlength="60"><span class="erro" hidden>Escreva o seu nome para continuar.</span></label><label>Tamanho<select name="tam"><option>Ainda não sei</option><option>34 ou 36</option><option>38 ou 40</option><option>42 ou 44</option><option>46 ou mais</option><option>Não é roupa</option></select></label></div>
-      <label>Conte a sua ideia<textarea name="ideia" rows="4" maxlength="400" placeholder="Ex.: transformar o vestido da minha mãe em um conjunto"></textarea></label>
-      <button class="bt v" type="submit">Pedir orçamento no WhatsApp</button>
+      <div class="duas"><label>Seu nome<input name="nome" autocomplete="given-name" maxlength="24"><span class="erro" hidden>Escreva o seu nome para continuar.</span></label><label>Tamanho<select name="tam"><option value="A medir">Ainda não sei</option><option>34 ou 36</option><option>38 ou 40</option><option>42 ou 44</option><option>46 ou mais</option><option>Não é roupa</option></select></label></div>
+      <label>Conte a sua ideia<textarea name="ideia" rows="3" maxlength="400" placeholder="Ex.: transformar o vestido da minha mãe em um conjunto"></textarea></label>
+      <button class="bt" type="submit">Pedir orçamento no WhatsApp</button>
     </div>
   </form>
 </section>
-<div class="costura"></div>
-<section class="sec" id="sobre">
-  <div class="sobre">
-    <figure class="mold"><img src="img/retrato.webp" srcset="img/retrato-p.webp 800w, img/retrato.webp 1440w" sizes="(max-width:1000px) 92vw, 48vw" alt="Mulher com vestido azul-marinho drapeado, abrindo a saia diante de um portão de ferro" width="1440" height="1101"></figure>
-    <div class="txt"><h2>Cerzir é unir com linha o que rasgou</h2><p>Aqui a costura fica à mostra. Um blazer ganha a saia de outro vestido, retalhos viram fuxico e uma calça velha vira bolsa.</p><ol class="passos"><li><b>Garimpo</b><span>Roupa parada, sobra de corte e tecido de mostruário.</span></li><li><b>Desenho</b><span>O croqui parte do pano que chegou.</span></li><li><b>Corte</b><span>A peça é aberta e cortada de novo.</span></li><li><b>Costura</b><span>Cada emenda é fechada à mão.</span></li></ol></div>
-  </div>
-</section>
 <section class="sec" id="medidas">
-  <div class="cab"><h2>Medidas e dúvidas</h2><p>Meça o corpo com a fita justa, sem apertar. Entre dois tamanhos, fique com o maior.</p></div>
+  <div class="cab"><h2>Medidas</h2><p>Meça o corpo com a fita justa, sem apertar. Entre dois tamanhos, fique com o maior.</p></div>
   <div class="ajuda">
     <table><caption class="sr">Tabela de medidas do corpo em centímetros</caption><thead><tr><th scope="col">Tamanho</th><th scope="col">Busto</th><th scope="col">Cintura</th><th scope="col">Quadril</th></tr></thead><tbody>
       <tr><th scope="row">36</th><td>84</td><td>66</td><td>94</td></tr><tr><th scope="row">38</th><td>88</td><td>70</td><td>98</td></tr><tr><th scope="row">40</th><td>92</td><td>74</td><td>102</td></tr><tr><th scope="row">42</th><td>96</td><td>78</td><td>106</td></tr><tr><th scope="row">44</th><td>100</td><td>82</td><td>110</td></tr></tbody></table>
@@ -79,16 +87,15 @@
   </div>
 </section>
 </main>
-<div class="costura"></div>
-<footer class="rodape cetim">
-  <img src="img/logo-vinho.svg" alt="Cerzir" width="674" height="300">
-  <div class="bts"><a class="bt" href="https://wa.me/" data-zap target="_blank" rel="noopener">Falar no WhatsApp</a><a class="bt" href="#pecas">Ver as peças</a></div>
-  <p>Site-modelo. Marca, preços, medidas e prazos são ilustrativos, e parte das imagens foi gerada por IA.</p>
+<footer class="rodape seda">
+  <img src="img/logo-branco.svg" alt="Bruna" width="736" height="156">
+  <p class="et-est">Estilista</p>
+  <div class="bts"><a class="bt branco" href="https://wa.me/" data-zap target="_blank" rel="noopener">Chamar no WhatsApp</a><a class="bt preto" href="#colecao">Ver a coleção</a></div>
+  <p>Prévia do site. Preços, medidas e prazos são ilustrativos, e parte das imagens foi gerada por IA.</p>
   <p><a href="marca.html">Identidade visual</a></p>
   <p>Site por <a href="https://lrgz.com.br">L R G Z</a></p>
 </footer>
-
-<dialog id="menu" aria-label="Menu"><div class="caixa"><button class="fecha" type="button">Fechar</button><a href="#pecas">Peças</a><a href="#passarela">Passarela</a><a href="#encomenda">Mande fazer</a><a href="#sobre">Sobre</a><a href="#medidas">Medidas</a></div></dialog>
+<dialog id="menu" aria-label="Menu"><div class="caixa"><button class="fecha" type="button">Fechar</button><a href="#colecao">Coleção</a><a href="#passarela">Passarela</a><a href="#atelie">Ateliê</a><a href="#encomenda">Sob medida</a><a href="#medidas">Medidas</a></div></dialog>
 <dialog id="peca" aria-label="Detalhes da peça"><div class="caixa"></div></dialog>
 <dialog id="sacola" aria-label="Sacola"><div class="caixa">
   <div class="sc-topo"><h2>Sacola</h2><button class="fecha" type="button">Fechar</button></div>
@@ -96,12 +103,13 @@
   <ul class="sc-itens"></ul>
   <form class="sc-fim" novalidate>
     <div class="duas"><label>Seu nome<input name="nome" autocomplete="name" maxlength="60"><span class="erro" hidden>Escreva o seu nome.</span></label><label>CEP<input name="cep" inputmode="numeric" autocomplete="postal-code" maxlength="9" placeholder="00000-000"><span class="erro" hidden>Confira o CEP.</span></label></div>
-    <fieldset><legend>Pagamento</legend><div class="chips" data-n="pag" data-o="Pix|Cartão em até 3x"></div></fieldset>
+    <fieldset><legend>Pagamento</legend><div class="chips dois" data-n="pag" data-o="Pix|Cartão em até 3x"></div></fieldset>
     <p class="sc-total"><span>Total das peças</span><b></b></p>
     <button class="bt" type="submit">Fechar pedido no WhatsApp</button>
   </form>
 </div></dialog>
-<script src="js/letras.js?v=3"></script>
-<script src="js/site.js?v=3"></script>
+<script src="js/site.js?v=4"></script>
+<script src="js/letras.js?v=4"></script>
+<script src="js/hero.js?v=4"></script>
 </body>
 </html>
