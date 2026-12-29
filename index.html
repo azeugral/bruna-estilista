@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cerzir · Jeans reaproveitado, costurado à mão</title>
+<meta name="description" content="Calças, jaquetas, saias e conjuntos feitos de jeans que já existia. Compre pronto ou mande o seu para reformar.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0e1838">
+<meta property="og:title" content="Cerzir · Jeans reaproveitado">
+<meta property="og:description" content="Roupa feita de jeans que já existia.">
+<meta property="og:image" content="https://azeugral.github.io/cerzir-modelo/img/og.jpg">
+<link rel="icon" href="img/simbolo.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css?v=1">
+</head>
+<body>
+<header class="topo" id="topo">
+  <button class="abre-menu" type="button" data-abre="menu">Menu</button>
+  <a class="marca" href="#inicio" aria-label="Cerzir, início"><img src="img/logo-linha-escuro.svg" alt="" width="990" height="160"></a>
+  <nav aria-label="Principal"><a href="#pecas">Peças</a><a href="#reforma">Reforme o seu</a><a href="#processo">Como é feito</a><a href="#medidas">Medidas</a></nav>
+  <button class="abre-sacola" type="button" data-abre="sacola">Sacola <b class="qt">0</b></button>
+</header>
+<main>
+<section class="hero jeans" id="inicio">
+  <h1 class="sr">Cerzir, roupas de jeans reaproveitado</h1>
+  <div class="colcha" id="colcha">
+    <div class="ret foto a1"><img src="img/f-quatro-tons-p.webp" alt="Calça pantalona em quatro tons de jeans"></div>
+    <div class="ret liso a2 az"></div>
+    <div class="ret foto a3"><img src="img/f-flor-aplicada-p.webp" alt="Jaqueta com flores de jeans aplicadas"></div>
+    <div class="ret foto a4"><img src="img/f-rosa-p.webp" alt="Saia com rosas de jeans e franjas"></div>
+    <div class="ret liso a5"></div>
+    <div class="ret foto a6"><img src="img/f-coracao-p.webp" alt="Calça com corações vazados"></div>
+    <div class="nome" id="nome" aria-hidden="true"><i class="lt"><img src="img/l0.webp" srcset="img/l0-m.webp 300w, img/l0.webp 620w" sizes="(max-width:760px) 34vw, 18vw" alt="" fetchpriority="high"></i><i class="lt"><img src="img/l1.webp" srcset="img/l1-m.webp 300w, img/l1.webp 620w" sizes="(max-width:760px) 34vw, 18vw" alt="" fetchpriority="high"></i><i class="lt"><img src="img/l2.webp" srcset="img/l2-m.webp 300w, img/l2.webp 620w" sizes="(max-width:760px) 34vw, 18vw" alt="" fetchpriority="high"></i><i class="lt"><img src="img/l3.webp" srcset="img/l3-m.webp 300w, img/l3.webp 620w" sizes="(max-width:760px) 34vw, 18vw" alt="" fetchpriority="high"></i><i class="lt"><img src="img/l4.webp" srcset="img/l4-m.webp 300w, img/l4.webp 620w" sizes="(max-width:760px) 34vw, 18vw" alt="" fetchpriority="high"></i><i class="lt"><img src="img/l5.webp" srcset="img/l5-m.webp 300w, img/l5.webp 620w" sizes="(max-width:760px) 34vw, 18vw" alt="" fetchpriority="high"></i></div>
+    <div class="ret foto b1"><img src="img/f-retalho-p.webp" alt="Calça de retalhos quadrados"></div>
+    <div class="ret liso b2"></div>
+    <div class="ret papel chamada">
+      <p>Roupa feita de jeans que já existia</p>
+      <div class="bts"><a class="bt" href="#pecas">Ver as peças</a><a class="bt vaz" href="#reforma">Reformar o meu</a></div>
+    </div>
+    <div class="ret liso b3 az"></div>
+    <div class="ret foto b4"><img src="img/f-borla-p.webp" alt="Jaqueta com barra de pingentes"></div>
+    <svg class="linha" id="linha" aria-hidden="true"><defs><mask id="mk" maskUnits="userSpaceOnUse"><path class="mp" fill="none" stroke="#fff" stroke-width="16"/></mask></defs><path class="somb" fill="none" mask="url(#mk)"/><path class="pt" fill="none" mask="url(#mk)"/><g class="agulha"><path d="M-2.2 0 0-3.4 40-2.2 58 0 40 2.2 0 3.4z" fill="#e9eff6"/><path d="M4-.9h11v1.8H4z" fill="#0e1838"/></g></svg>
+  </div>
+</section>
+<div class="ourela"></div>
+<section class="sec claro" id="pecas">
+  <div class="cab"><h2>Peças prontas</h2><p>Cada uma começa num jeans usado. O tom e o desgaste variam, por isso nenhuma sai igual à outra.</p></div>
+  <div class="filtros" role="group" aria-label="Filtrar peças"></div>
+  <ul class="grade" id="grade"></ul>
+</section>
+<div class="ourela inv"></div>
+<section class="sec jeans" id="reforma">
+  <div class="cab"><h2>Reforme o seu jeans</h2><p>Tem uma peça parada no armário? Escolha o acabamento e receba o orçamento pelo WhatsApp.</p></div>
+  <form class="oficina" id="form" novalidate>
+    <fieldset class="acab"><legend>Acabamento</legend><div class="amostras"></div></fieldset>
+    <div class="ficha">
+      <fieldset><legend>Qual é a peça?</legend><div class="chips" data-n="peca" data-o="Calça|Jaqueta|Saia|Short|Colete|Outra"></div></fieldset>
+      <fieldset><legend>Como ela está?</legend><div class="chips" data-n="estado" data-o="Inteira|Com furo ou rasgo|Não serve mais|Desbotada"></div></fieldset>
+      <div class="duas"><label>Seu nome<input name="nome" autocomplete="given-name" maxlength="60"><span class="erro" hidden>Escreva o seu nome para continuar.</span></label><label>Tamanho<select name="tam"><option>Ainda não sei</option><option>34 ou 36</option><option>38 ou 40</option><option>42 ou 44</option><option>46 ou mais</option></select></label></div>
+      <label>O que você imagina?<textarea name="ideia" rows="3" maxlength="400" placeholder="Ex.: flores na lateral, do bolso até a barra"></textarea></label>
+      <button class="bt" type="submit">Pedir orçamento no WhatsApp</button>
+    </div>
+  </form>
+</section>
+<div class="ourela"></div>
+<section class="sec claro" id="processo">
+  <div class="feito">
+    <figure class="ret foto grande"><img src="img/colcha.webp" alt="Blusa coberta por quadrados de jeans costurados um a um"></figure>
+    <div class="txt">
+      <h2>Cerzir é unir com linha o que rasgou</h2>
+      <p>É a costura miúda que fecha um furo e devolve o tecido ao uso. Fazemos isso com calças, jaquetas e sobras de corte.</p>
+      <p>Fabricar um único jeans novo consome cerca de 7.500 litros de água, segundo a <a href="https://news.un.org/en/story/2019/03/1035161" target="_blank" rel="noopener">ONU</a>. O nosso tecido já está pronto.</p>
+      <ol class="passos">
+        <li><b>Escolha</b><span>Separamos jeans firme, sem fio cansado.</span></li>
+        <li><b>Desmonte</b><span>A peça é descosturada e lavada.</span></li>
+        <li><b>Corte</b><span>Os tons são combinados no molde novo.</span></li>
+        <li><b>Costura</b><span>Flor, franja e retalho entram à mão.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+<section class="sec claro" id="medidas">
+  <div class="cab"><h2>Medidas e dúvidas</h2><p>Meça o corpo com a fita justa, sem apertar. Entre dois tamanhos, fique com o maior.</p></div>
+  <div class="ajuda">
+    <table><caption class="sr">Tabela de medidas do corpo em centímetros</caption><thead><tr><th scope="col">Tamanho</th><th scope="col">Busto</th><th scope="col">Cintura</th><th scope="col">Quadril</th></tr></thead><tbody>
+      <tr><th scope="row">36</th><td>84</td><td>66</td><td>94</td></tr><tr><th scope="row">38</th><td>88</td><td>70</td><td>98</td></tr><tr><th scope="row">40</th><td>92</td><td>74</td><td>102</td></tr><tr><th scope="row">42</th><td>96</td><td>78</td><td>106</td></tr><tr><th scope="row">44</th><td>100</td><td>82</td><td>110</td></tr></tbody></table>
+    <div class="faq">
+      <details open><summary>Como lavar?</summary><p>Do avesso, à mão, com água fria e sabão neutro. Seque à sombra. Peças com pérola ou strass não vão à máquina.</p></details>
+      <details><summary>Qual é o prazo?</summary><p>Peça pronta sai em até 3 dias úteis. Reforma leva de 10 a 20 dias, conforme o acabamento.</p></details>
+      <details><summary>E se não servir?</summary><p>Você tem 7 dias depois de receber para pedir troca ou devolução das peças prontas.</p></details>
+      <details><summary>Como envio o meu jeans?</summary><p>Pelo correio ou entregando no ateliê, depois do orçamento aprovado. Mande a peça lavada.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+<div class="ourela inv"></div>
+<footer class="rodape jeans">
+  <img src="img/logo-linha-escuro.svg" alt="Cerzir" width="990" height="160">
+  <div class="bts"><a class="bt" href="https://wa.me/" data-zap target="_blank" rel="noopener">Falar no WhatsApp</a><a class="bt vaz" href="#pecas">Ver as peças</a></div>
+  <p>Site-modelo. Marca, preços, medidas e prazos são ilustrativos.</p>
+  <p><a href="marca.html">Identidade visual</a></p>
+  <p>Site por <a href="https://lrgz.com.br">L R G Z</a></p>
+</footer>
+
+<dialog id="menu" aria-label="Menu"><div class="caixa"><button class="fecha" type="button">Fechar</button><a href="#pecas">Peças</a><a href="#reforma">Reforme o seu</a><a href="#processo">Como é feito</a><a href="#medidas">Medidas</a></div></dialog>
+<dialog id="peca" aria-label="Detalhes da peça"><div class="caixa"></div></dialog>
+<dialog id="sacola" aria-label="Sacola"><div class="caixa">
+  <div class="sc-topo"><h2>Sacola</h2><button class="fecha" type="button">Fechar</button></div>
+  <div class="sc-frete"><p></p><i><b></b></i></div>
+  <ul class="sc-itens"></ul>
+  <form class="sc-fim" novalidate>
+    <div class="duas"><label>Seu nome<input name="nome" autocomplete="name" maxlength="60"><span class="erro" hidden>Escreva o seu nome.</span></label><label>CEP<input name="cep" inputmode="numeric" autocomplete="postal-code" maxlength="9" placeholder="00000-000"><span class="erro" hidden>Confira o CEP.</span></label></div>
+    <fieldset><legend>Pagamento</legend><div class="chips" data-n="pag" data-o="Pix|Cartão em até 3x"></div></fieldset>
+    <p class="sc-total"><span>Total das peças</span><b></b></p>
+    <button class="bt" type="submit">Fechar pedido no WhatsApp</button>
+  </form>
+</div></dialog>
+<script src="js/site.js?v=1"></script>
+</body>
+</html>
